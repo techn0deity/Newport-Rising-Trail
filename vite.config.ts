@@ -9,7 +9,7 @@ export default defineConfig({
       // Update the app in the background and switch to the new version
       // on the next launch, without asking the user anything.
       registerType: "autoUpdate",
-      includeAssets: ["icon-192.png", "icon-512.png", "share-image.png"],
+      includeAssets: ["icon-192.png", "icon-512.png", "icon-maskable-512.png", "share-image.png"],
 
       manifest: {
         name: "Newport Rising Chartist Trail",
@@ -20,7 +20,7 @@ export default defineConfig({
         scope: "/",
         display: "standalone",
         orientation: "portrait",
-        background_color: "#ede532",
+        background_color: "#000000",
         theme_color: "#ede532",
         lang: "en-GB",
         categories: ["education", "travel", "navigation"],
@@ -28,7 +28,7 @@ export default defineConfig({
           { src: "/icon-192.png", sizes: "192x192", type: "image/png" },
           { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
           {
-            src: "/icon-512.png",
+            src: "/icon-maskable-512.png",
             sizes: "512x512",
             type: "image/png",
             purpose: "maskable",
